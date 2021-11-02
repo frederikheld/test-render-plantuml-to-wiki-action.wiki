@@ -1,8 +1,10 @@
 Welcome to the test-render-plantuml-to-wiki-action wiki!
 
 ## Diagram 1
-## PNG
+## PNG (default)
+[[/attachments/auto-generated/diagrams/png-default/Diagram 1.png|alt=Diagram 1]]
 
+## PNG (explicit)
 [[/attachments/auto-generated/diagrams/png/Diagram 1.png|alt=Diagram 1]]
 
 ## SVG
