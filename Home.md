@@ -5,7 +5,7 @@ Welcome to the test-render-plantuml-to-wiki-action wiki!
 [[/attachments/auto-generated/diagrams/architecture/png-default/Diagram 1.png|alt=Diagram 1 (png default)]]
 
 ## PNG (explicit)
-[[/attachments/auto-generated/diagrams/architecture/png/Diagram 1.png|alt=Diagram 1 (png)]]
+[[/attachments/auto-generated/diagrams/architecture/png-default/roadmap.png|alt=Diagram 1 (png)]]
 
 ## SVG
 [[/attachments/auto-generated/diagrams/architecture/svg/Diagram 1.svg|alt=Diagram 1 (svg)]]
