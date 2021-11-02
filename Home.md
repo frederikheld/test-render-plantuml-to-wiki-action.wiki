@@ -11,7 +11,7 @@ Welcome to the test-render-plantuml-to-wiki-action wiki!
 [[/attachments/auto-generated/diagrams/svg/Diagram 1.svg|alt=Diagram 1]]
 
 ## PDF
-[[/attachments/auto-generated/diagrams/pdf/Diagram 1.pdf|alt=Diagram 1]]
+[Diagram 1 (pdf)](/attachments/auto-generated/diagrams/pdf/Diagram 1.pdf)
 
 ## EPS
-[[/attachments/auto-generated/diagrams/eps/Diagram 1.eps|alt=Diagram 1]]
+[Diagram 1 (eps)](/attachments/auto-generated/diagrams/pdf/Diagram 1.eps)
